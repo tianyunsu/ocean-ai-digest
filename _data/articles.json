@@ -17431,7 +17431,7 @@
       "fetchedAt": "2026-05-07T07:45:49.243421"
     }
   ],
-  "lastUpdated": "2026-11-28T05:58:06.766188",
+  "lastUpdated": "2026-11-29T05:11:16.961097",
   "stats": {
     "total": 1162,
     "newToday": 0,
@@ -17447,10 +17447,10 @@
       "data-quality": 37
     },
     "validation": {
-      "newCandidates": 28,
-      "afterTitleDedup": 28,
+      "newCandidates": 15,
+      "afterTitleDedup": 15,
       "validNew": 0,
-      "invalidNew": 28
+      "invalidNew": 15
     }
   }
 }
