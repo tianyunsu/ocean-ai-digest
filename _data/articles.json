@@ -17776,10 +17776,10 @@
       "fetchedAt": "2026-05-07T07:45:49.243421"
     }
   ],
-  "lastUpdated": "2026-12-03T23:21:14.790281",
+  "lastUpdated": "2026-12-04T12:35:45.162301",
   "stats": {
     "total": 1185,
-    "newToday": 1,
+    "newToday": 0,
     "byCategory": {
       "marine-ai": 755,
       "open-cruise": 57,
@@ -17792,9 +17792,9 @@
       "data-quality": 37
     },
     "validation": {
-      "newCandidates": 28,
-      "afterTitleDedup": 28,
-      "validNew": 1,
+      "newCandidates": 27,
+      "afterTitleDedup": 27,
+      "validNew": 0,
       "invalidNew": 27
     }
   }
