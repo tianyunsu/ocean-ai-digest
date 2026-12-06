@@ -29,8 +29,13 @@ import json
 import re
 from datetime import datetime, timedelta
 import os
+import sys
 from urllib.parse import urljoin, urlparse
 from concurrent.futures import ThreadPoolExecutor, as_completed
+
+# 字段扩展（doi/arxiv/evidence/workAreas/journal），纯函数无网络请求
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from enrich_articles import enrich_all, enrichment_stats
 
 # 源站URL
 MAIN_URL = "https://tianyunsu.github.io/ocean-data-daily-report/"
@@ -554,6 +559,9 @@ def main():
     if before_dedup != after_dedup:
         print(f"\n[全量去重] {before_dedup} → {after_dedup} 条（移除 {before_dedup - after_dedup} 条重复）")
 
+    # 字段扩展：新抓取与历史记录统一补 doi/arxiv/evidence/workAreas/journal
+    enrich_all(all_articles)
+
     all_articles.sort(key=lambda x: (x.get('date', ''), x.get('reportDate', '')), reverse=True)
 
     # 重新编号（保证 id 唯一稳定）
@@ -595,7 +603,8 @@ def main():
                 "afterTitleDedup": len(deduped_new),
                 "validNew": new_count,
                 "invalidNew": len(invalid_new),
-            }
+            },
+            "enrichment": enrichment_stats(all_articles),
         }
     }
 
