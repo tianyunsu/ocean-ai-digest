@@ -26078,7 +26078,7 @@
       "journal": null
     }
   ],
-  "lastUpdated": "2026-12-05T05:43:59.733664",
+  "lastUpdated": "2026-12-06T05:28:03.991144",
   "stats": {
     "total": 1185,
     "newToday": 0,
@@ -26098,6 +26098,23 @@
       "afterTitleDedup": 27,
       "validNew": 0,
       "invalidNew": 27
+    },
+    "enrichment": {
+      "doiCount": 323,
+      "arxivCount": 187,
+      "journalCount": 117,
+      "byEvidence": {
+        "preprint": 199,
+        "journal": 325,
+        "other": 661
+      },
+      "byWorkArea": {
+        "质量控制": 147,
+        "产品制作": 618,
+        "数据重建": 215,
+        "共享航次与地质样品": 220,
+        "汇交审查": 233
+      }
     }
   }
 }
