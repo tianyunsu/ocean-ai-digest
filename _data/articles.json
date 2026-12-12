@@ -27340,10 +27340,10 @@
       "journal": null
     }
   ],
-  "lastUpdated": "2026-12-11T13:19:02.292340",
+  "lastUpdated": "2026-12-12T13:24:22.603895",
   "stats": {
     "total": 1242,
-    "newToday": 26,
+    "newToday": 0,
     "byCategory": {
       "marine-ai": 812,
       "open-cruise": 57,
@@ -27356,9 +27356,9 @@
       "data-quality": 37
     },
     "validation": {
-      "newCandidates": 56,
-      "afterTitleDedup": 55,
-      "validNew": 26,
+      "newCandidates": 30,
+      "afterTitleDedup": 29,
+      "validNew": 0,
       "invalidNew": 29
     },
     "enrichment": {
