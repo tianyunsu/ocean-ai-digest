@@ -27968,7 +27968,7 @@
       "journal": null
     }
   ],
-  "lastUpdated": "2026-12-14T12:02:15.035017",
+  "lastUpdated": "2026-12-15T17:59:00.928633",
   "stats": {
     "total": 1270,
     "newToday": 0,
@@ -27984,10 +27984,10 @@
       "data-quality": 37
     },
     "validation": {
-      "newCandidates": 32,
-      "afterTitleDedup": 31,
+      "newCandidates": 19,
+      "afterTitleDedup": 18,
       "validNew": 0,
-      "invalidNew": 31
+      "invalidNew": 18
     },
     "enrichment": {
       "doiCount": 368,
